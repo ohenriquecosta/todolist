@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Minhas Tarefas</h1>
+        <span id="date-display"></span>
+      </header>
+
+      <form id="task-form">
+        <input
+          type="text"
+          id="task-input"
+          placeholder="Adicionar nova tarefa..."
+          autocomplete="off"
+          maxlength="120"
+        />
+        <button type="submit" aria-label="Adicionar tarefa">+</button>
+      </form>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="active">Pendentes</button>
+        <button class="filter-btn" data-filter="completed">Concluídas</button>
+      </div>
+
+      <ul id="task-list"></ul>
+
+      <footer>
+        <span id="task-count"></span>
+        <button id="clear-completed" class="clear-btn">Limpar concluídas</button>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
